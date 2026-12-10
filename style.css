@@ -266,3 +266,22 @@ html[lang="ja"] .lang-switch [data-set-lang="ja"] {
   font-size: 0.8em;
   font-weight: 700;
 }
+
+/* Web-only links page: grows with its content instead of a fixed 16:9 frame */
+@media (min-width: 900px) {
+  .slide.links {
+    height: auto;
+    min-height: calc(1080 * var(--u));
+    padding: calc(80 * var(--u)) 0 calc(80 * var(--u));
+  }
+
+  .slide.links .text,
+  .slide.links .caption {
+    position: static;
+    margin-left: calc(88 * var(--u));
+  }
+
+  .slide.links .caption {
+    margin-top: calc(80 * var(--u));
+  }
+}
