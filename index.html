@@ -1,474 +1,659 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-    <title>Yuki Kuwashima - Media Artist & iOS App Developer</title>
-    
-    <!-- Open Graph / Social Media Meta Tags -->
-    <meta property="og:title" content="Yuki Kuwashima - Shader Artist & iOS App Developer">
-    <meta property="og:description" content="Portfolio of Yuki Kuwashima, a Metal shader graphics / iOS App Engineer">
-    <meta property="og:image" content="assets/mainImage.png">
-    <meta property="og:url" content="http://yuruyuru.tech">
-    <meta property="og:type" content="website">
-    <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:site" content="@yukiny_sfc">
-    <link rel="stylesheet" href="styles.css">
-    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-    <script src="script.js" defer></script>
-    <!-- Device-specific fluid simulation scripts -->
-    <script>
-        // Check if the device is mobile
-        if (window.innerWidth <= 768) {
-            // Mobile version
-            document.write('<script src="simple-fluid.js" defer><\/script>');
-        } else {
-            // Desktop version
-            document.write('<script src="fluid-simulation.js" defer><\/script>');
-        }
-    </script>
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuki Kuwashima</title>
+<meta name="description" content="Yuki Kuwashima - Graphics Engineer. 3D Graphics, Physically Based Rendering, Fluid Simulation. iOS, macOS, visionOS Applications.">
+<meta property="og:title" content="Yuki Kuwashima">
+<meta property="og:description" content="Graphics Engineer. 3D Graphics, Physically Based Rendering, Fluid Simulation. iOS, macOS, visionOS Applications.">
+<meta property="og:image" content="https://yuruyuru.tech/assets/s01.jpg">
+<meta property="og:url" content="https://yuruyuru.tech/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:site" content="@yukiny_sfc">
+<script>
+(function () {
+  var l = null;
+  try { l = localStorage.getItem('lang'); } catch (e) {}
+  if (l !== 'en' && l !== 'ja') l = (navigator.language || '').toLowerCase().indexOf('ja') === 0 ? 'ja' : 'en';
+  document.documentElement.lang = l;
+})();
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+New:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<script src="main.js" defer></script>
 </head>
 <body>
-    <div id="webgl-fluid-container"></div>
-    <!-- Header & Navigation -->
-    <header>
-        <div class="container">
-            <div class="logo">
-                <h1>Yuki Kuwashima</h1>
-            </div>
-            <nav>
-                <ul>
-                    <li><a href="#home">Home</a></li>
-                    <li><a href="#about">About</a></li>
-                    <li><a href="#skills">Skills</a></li>
-                    <li><a href="#projects">Projects</a></li>
-                </ul>
-            </nav>
-            <div class="menu-toggle">
-                <i class="fas fa-bars"></i>
-            </div>
-        </div>
-    </header>
+<main>
+<section class="slide" data-lang="en" style="--img-x:1172;--img-w:660;--text-w:1004">
+  <div class="text">
+    <h1 class="title">Yuki Kuwashima</h1>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Graphics Engineer</p>
+        <p class="body">3D Graphics, Physically Based Rendering, Fluid Simulation</p>
+        <p class="body">iOS, macOS, visionOS Applications</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Past Careers</p>
+        <p class="body">Life is Tech! Mentor Internship - 2020.07-2026.03</p>
+        <p class="body">Starbucks Barista - 2021.04-2022.12</p>
+        <p class="body">[[Undisclosed Information]] Inc. iOS Application Engineer Internship - 2022.09-2026.03</p>
+        <p class="body">TaDah Inc. iOS Application Engineer - 2023.01-2026.03</p>
+        <p class="body">PGN Inc. Metal Shader Engineer - 2024.05-2026.03</p>
+        <p class="body">TeamLab Inc. Short-Term Interactive Team Internship - 2024.08-2weeks</p>
+        <p class="body">Takram Inc. Design Engineer Internship - 2024.09-2024.12</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Current Career</p>
+        <p class="body">[[Undisclosed Information]] Inc. iOS Application Engineer - 2026.04-now</p>
+        <p class="body">Researcher, Keio Research Institute at SFC - 2026.06-now</p>
+      </div>
+      <div class="section">
+        <a class="body github" href="https://github.com/yukiny0811" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span>yukiny0811</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="lang-switch"><button type="button" data-set-lang="en">EN</button> / <button type="button" data-set-lang="ja">JA</button></div>
+  <div class="media"><img src="assets/s01.jpg" alt="Yuki Kuwashima"></div>
+  <p class="caption">2026 Yuki Kuwashima</p>
+</section>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <div class="hero-content">
-                <h1>Hello, I'm <span class="highlight">Yuki Kuwashima</span></h1>
-                <h2>Shader Artist & iOS App Developer</h2>
-                <p>I am a Metal shader graphics / iOS App Engineer</p>
-                <div class="cta-buttons">
-                    <a href="#projects" class="btn primary-btn">View My Work</a>
-                    <a href="https://github.com/yukiny0811" class="btn secondary-btn"><i class="fab fa-github"></i> GitHub</a>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="slide" data-lang="ja" style="--img-x:1172;--img-w:660;--text-w:1004">
+  <div class="text">
+    <h1 class="title j">桑島侑己</h1>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Graphics Engineer</p>
+        <p class="body">3D Graphics, Physically Based Rendering, Fluid Simulation</p>
+        <p class="body">iOS, macOS, visionOS Applications</p>
+      </div>
+      <div class="section">
+        <p class="subtitle j">経歴</p>
+        <p class="body">Life is Tech! Mentor Internship - 2020.07-2026.03</p>
+        <p class="body">Starbucks Barista - 2021.04-2022.12</p>
+        <p class="body">[[<span class="j">非公開情報</span>]] Inc. iOS Application Engineer Internship - 2022.09-2026.03</p>
+        <p class="body">TaDah Inc. iOS Application Engineer - 2023.01-2026.03</p>
+        <p class="body">PGN Inc. Metal Shader Engineer - 2024.05-2026.03</p>
+        <p class="body">TeamLab Inc. Short-Term Interactive Team Internship - 2024.08-2weeks</p>
+        <p class="body">Takram Inc. Design Engineer Internship - 2024.09-2024.12</p>
+      </div>
+      <div class="section">
+        <p class="subtitle j">現在の仕事</p>
+        <p class="body">[[<span class="j">非公開情報</span>]] Inc. iOS Application Engineer - 2026.04-now</p>
+        <p class="body j">慶應義塾大学SFC研究所 所員 - 2026.06-now</p>
+      </div>
+      <div class="section">
+        <a class="body github" href="https://github.com/yukiny0811" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg><span>yukiny0811</span></a>
+      </div>
+    </div>
+  </div>
+  <div class="lang-switch"><button type="button" data-set-lang="en">EN</button> / <button type="button" data-set-lang="ja">JA</button></div>
+  <div class="media"><img src="assets/s01.jpg" alt="桑島侑己"></div>
+  <p class="caption">2026 Yuki Kuwashima</p>
+</section>
 
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-image">
-                    <img src="assets/YukiKuwashima.PNG" alt="Yuki Kuwashima" class="profile-image">
-                </div>
-                <div class="about-text">
-                    <p>Hello, I am a fourth-year undergraduate student at Keio University, focusing on research in computer simulation and art. I am also active as an iOS and visionOS application engineer.</p>
-                    <p>At the university, I am affiliated with the Wakita Laboratory, where I conduct researches on computer graphics and visualization.</p>
-                    <div class="personal-info">
-                        <div class="info-item">
-                            <span class="info-label">Name:</span>
-                            <span class="info-value">Yuki Kuwashima</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Email:</span>
-                            <span class="info-value">yukiny0811@gmail.com</span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">GitHub:</span>
-                            <span class="info-value"><a href="https://github.com/yukiny0811">github.com/yukiny0811</a></span>
-                        </div>
-                        <div class="info-item">
-                            <span class="info-label">Twitter:</span>
-                            <span class="info-value"><a href="https://twitter.com/yukiny_sfc">@yukiny_sfc</a></span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="slide" data-lang="en" style="--img-x:1047;--img-w:785;--text-w:879">
+  <div class="text">
+    <h2 class="title">Ars Electronica 2023</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Mother Fluctuation</p>
+        <p class="body">An immersive audiovisual installation using climate change big data.</p>
+        <p class="body">Visualizing and sonifying landscapes that evoke the disasters caused by global warming.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Scene2 Research &amp; Software Development</p>
+        <p class="body">Scene2 Visual Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">8K Resolution, Particle Simulation, Fluid Simulation</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body">Ars Electronica Festival, Data Art and Science, DeepSpace8K, Linz, 2023</p>
+        <p class="body">Ars Electronica Festival, Future Lab Night, Linz, 2023</p>
+        <p class="body"><a href="https://www.youtube.com/watch?v=4YYHjoOBvEY" target="_blank" rel="noopener">https://www.youtube.com/watch?v=4YYHjoOBvEY</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s03.jpg" alt="Ars Electronica 2023" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="skills">
-        <div class="container">
-            <h2 class="section-title">My Skills</h2>
-            <div class="skills-content">
-                <div class="skill-category">
-                    <h3>Creative Technologies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-code"></i></div>
-                            <h4>Metal Shader</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-cube"></i></div>
-                            <h4>3D Graphics</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-laptop-code"></i></div>
-                            <h4>Creative Coding</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-water"></i></div>
-                            <h4>Fluid Dynamics</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="skill-category">
-                    <h3>Programming Technologies</h3>
-                    <div class="skills-grid">
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-swift"></i></div>
-                            <h4>Swift</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 95%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fab fa-apple"></i></div>
-                            <h4>iOS Apps</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 90%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-desktop"></i></div>
-                            <h4>macOS Apps</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 85%"></div>
-                            </div>
-                        </div>
-                        <div class="skill-item">
-                            <div class="skill-icon"><i class="fas fa-vr-cardboard"></i></div>
-                            <h4>visionOS Apps</h4>
-                            <div class="skill-bar">
-                                <div class="skill-level" style="width: 80%"></div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="slide" data-lang="ja" style="--img-x:1069;--img-w:763;--text-w:901">
+  <div class="text">
+    <h2 class="title">Ars Electronica 2023</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Mother Fluctuation</p>
+        <p class="body j">気候変動のビッグデータを用いた没入型オーディオビジュアルインスタレーション</p>
+        <p class="body j">温暖化が人類にもたらす大災害を想起させる風景を可視化／可聴化</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Scene2 Research &amp; Software Development</p>
+        <p class="body">Scene2 Visual Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">8K Resolution, Particle Simulation, Fluid Simulation</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body">Ars Electronica Festival, Data Art and Science, DeepSpace8K, Linz, 2023</p>
+        <p class="body">Ars Electronica Festival, Future Lab Night, Linz, 2023</p>
+        <p class="body"><a href="https://www.youtube.com/watch?v=4YYHjoOBvEY" target="_blank" rel="noopener">https://www.youtube.com/watch?v=4YYHjoOBvEY</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s04.jpg" alt="Ars Electronica 2023" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
 
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2 class="section-title">My Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/SwiftyCreatives.png" alt="Swifty Creatives Framework"></div>
-                    <div class="project-info">
-                        <h3>Swifty Creatives Framework <a href="https://github.com/yukiny0811/swifty-creatives" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>A creative coding framework for Swift that fulfills your wish: "I want to do creative coding in Swift!" This framework doesn't simply wrap functions from Processing or OpenFrameworks; it's built entirely from scratch using Metal and Swift—from shaders and coordinate calculations to transparency handling and input/output.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2023</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>iOS</span>
-                            <span>macOS</span>
-                            <span>visionOS</span>
-                            <span>3D Graphics</span>
-                            <span>Creative Coding</span>
-                            <span>OSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/clubNinja.png" alt="Club Ninja"></div>
-                    <div class="project-info">
-                        <h3>Club Ninja <span class="award-badge">LineYahoo HackU 2024 - Happy Hacking Award</span></h3>
-                        <p>Club Ninja is an innovative game blending bullet-hell shooters and rhythm games. Players slash through enemies and dodge bullets, all synchronized perfectly to dynamic music. Three types of rhythm notes challenge players to time their attacks precisely, delivering an entirely new gaming experience. I was responsible for all technical engineering, while Kairi Haruna handled all sound engineering.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2024</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>Sound</span>
-                            <span>Game</span>
-                            <span>Creative Coding</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image"><img src="assets/EasyMetalShader.gif" alt="EasyMetalShader"></div>
-                    <div class="project-info">
-                        <h3>EasyMetalShader <a href="https://github.com/yukiny0811/EasyMetalShader" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>EasyMetalShader is a Swift library that simplifies the creation of Metal shader pipelines. By defining variables in your class, you can effortlessly pass them to shaders. The library provides predefined variables like gid for [[thread_position_in_grid]], streamlining shader development.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2024</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>iOS</span>
-                            <span>macOS</span>
-                            <span>visionOS</span>
-                            <span>Shader</span>
-                            <span>OSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/Depse.png" alt="Depse">
-                    </div>
-                    <div class="project-info">
-                        <h3>Depse <a href="https://apps.apple.com/us/app/depse/id1639669245" class="btn small-btn"><i class="fas fa-external-link-alt"></i> App Store</a> <a href="https://apps.apple.com/jp/story/id1681707216?l=en-US" class="btn small-btn"><i class="fas fa-newspaper"></i> Story</a></h3>
-                        <p>Depse is an image editing app designed for iOS 16's lock screen customization. It allows users to separately edit subjects and backgrounds, adjust brightness, saturation, and color tones, and offers over 30 original preset filters. The app also features a clock guide for easy shooting and editing, optimizing images for the lock screen's depth effect. Additionally, users can draw inspiration from works by creators worldwide. Developed by a team of three, and my contributions included implementing image processing using Metal, designing the Discover tab interface, creating shaders, and making various detailed adjustments.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2023</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>iOS</span>
-                            <span>macOS</span>
-                            <span>visionOS</span>
-                            <span>3D Graphics</span>
-                            <span>Metal Shader</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/sapporo.jpg" alt="Sapporo International Art Festival 2024">
-                    </div>
-                    <div class="project-info">
-                        <h3>Sapporo International Art Festival 2024 <a href="https://www.facebook.com/story.php/?story_fbid=912373287255551&id=100054486638964" class="btn small-btn"><i class="fab fa-facebook"></i> Project</a></h3>
-                        <p>At the Sapporo International Art Festival 2024 (SIAF2024), fluid simulations were employed to depict Earth's crustal movements. I was responsible for implementing a 5-minute segment, including the section shown in the image.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2024</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>Fluid</span>
-                            <span>Art</span>
-                            <span>Graphics</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/ars.jpg" alt="Ars Electronica 2023">
-                    </div>
-                    <div class="project-info">
-                        <h3>Ars Electronica 2023 <a href="https://www.youtube.com/watch?v=4YYHjoOBvEY" class="btn small-btn"><i class="fab fa-youtube"></i> Video</a> <a href="https://ars.electronica.art/futurelab/de/projects-data-art-science-project-2023/#Wakita" class="btn small-btn"><i class="fas fa-external-link-alt"></i> Project</a></h3>
-                        <p>In this project, each particle is composed of characters from the IPCC report. Using fluid simulation algorithms, the visualization depicts the text melting alongside glaciers, symbolizing the effects of climate change. I was responsible for implementing the glacier segment, which spans 90 seconds.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2023</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>Creative Coding</span>
-                            <span>Art</span>
-                            <span>Graphics</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/nodeEditor.gif" alt="EasyNodeEditor">
-                    </div>
-                    <div class="project-info">
-                        <h3>EasyNodeEditor <a href="https://github.com/yukiny0811/easy-node-editor" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>EasyNodeEditor is a SwiftUI library designed to simplify the creation of node editors. Its primary goal is to minimize internal complexity, allowing developers to focus on node creation. The library is currently in the alpha stage of development.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2022</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>Graphics</span>
-                            <span>Creative Coding</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/SVGSwiftUI.png" alt="SVGSwiftUI">
-                    </div>
-                    <div class="project-info">
-                        <h3>SVGSwiftUI <a href="https://github.com/yukiny0811/SVGSwiftUI" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>SVGSwiftUI is a SwiftUI library that enables rendering of SVG files by converting them into SwiftUI Paths. This allows for seamless integration of SVG graphics into SwiftUI applications.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>iOS</span>
-                            <span>macOS</span>
-                            <span>OSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/MetalVertexHelper.png" alt="MetalVertexHelper">
-                    </div>
-                    <div class="project-info">
-                        <h3>MetalVertexHelper <a href="https://github.com/yukiny0811/MetalVertexHelper" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>Converts Swift structs into C-compatible tuples, including necessary padding for alignment.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>C</span>
-                            <span>OSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="image-placeholder">
-                            <i class="fas fa-code"></i>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>EasyShaderView <a href="https://github.com/yukiny0811/EasyShaderView" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>Simple Metal View for SwiftUI</p>
-                        <div class="project-meta">
-                            <span class="project-year">2024</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>SwiftUI</span>
-                            <span>Metal</span>
-                            <span>OSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <div class="image-placeholder">
-                            <i class="fas fa-image"></i>
-                        </div>
-                    </div>
-                    <div class="project-info">
-                        <h3>TextureRenderer <a href="https://github.com/yukiny0811/TextureRenderer" class="btn small-btn"><i class="fab fa-github"></i> GitHub</a></h3>
-                        <p>Simple MTLTexture Renderer for SwiftUI</p>
-                        <div class="project-meta">
-                            <span class="project-year">2024</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>SwiftUI</span>
-                            <span>Metal</span>
-                            <span>OSS</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/SwiftPathTracer.JPG" alt="Swift Path Tracer">
-                    </div>
-                    <div class="project-info">
-                        <h3>Swift Path Tracer</h3>
-                        <p>Swift+Metal Path Tracer. Runs in realtime.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>3D Graphics</span>
-                            <span>Rendering</span>
-                            <span>Path Tracing</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/PathTracerLensSimulation.JPG" alt="Lens Simulation">
-                    </div>
-                    <div class="project-info">
-                        <h3>Lens Simulation</h3>
-                        <p>Swift+Metal Path Tracer with Lens Simulation.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2025</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>Metal</span>
-                            <span>3D Graphics</span>
-                            <span>Rendering</span>
-                            <span>Path Tracing</span>
-                            <span>Lens Simulation</span>
-                        </div>
-                    </div>
-                </div>
-                
-                <div class="project-card">
-                    <div class="project-image">
-                        <img src="assets/SensiblePaster.png" alt="Sensible Paster">
-                    </div>
-                    <div class="project-info">
-                        <h3>Sensible Paster <a href="https://apps.apple.com/jp/app/sensible-paster/id1553906835?mt=12" class="btn small-btn"><i class="fas fa-external-link-alt"></i> App Store</a></h3>
-                        <p>Sensible Paster is a macOS application that allows users to extract text from selected screen areas, similar to taking a screenshot. The extracted text is automatically copied to the clipboard for easy pasting. All text recognition is performed on-device, ensuring functionality even offline.</p>
-                        <div class="project-meta">
-                            <span class="project-year">2021</span>
-                        </div>
-                        <div class="project-tags">
-                            <span>Swift</span>
-                            <span>macOS</span>
-                            <span>OCR</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
+<section class="slide" data-lang="en" style="--img-x:1159;--img-w:673;--text-w:991">
+  <div class="text">
+    <h2 class="title">Sapporo International Art Festival 2024</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Over Billions of Years</p>
+        <p class="body">“If humans could live for a billion years, we might witness the land itself begin to flow like a fluid.”</p>
+        <p class="body">Renders the birth and transformation of the land through high-resolution visuals and spatial sound.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Scene4 Research &amp; Visual Software Development</p>
+        <p class="body">Scene5 Research &amp; Visual Software Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">8K Resolution, Particle Simulation, Fluid Simulation</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body">Sapporo International Art Festival, Moerenuma Park, Sapporo, 2024</p>
+        <p class="body"><a href="https://2024.siaf.jp/guidekit/moere-en.pdf" target="_blank" rel="noopener">https://2024.siaf.jp/guidekit/moere-en.pdf</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s05.jpg" alt="Sapporo International Art Festival 2024" loading="lazy"></div>
+  <p class="caption">2024 Yuki Kuwashima</p>
+</section>
 
-    <!-- Footer -->
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 Yuki Kuwashima. All Rights Reserved.</p>
-            <div class="footer-links">
-                <a href="https://github.com/yukiny0811" class="social-link"><i class="fab fa-github"></i></a>
-                <a href="mailto:yukiny0811@gmail.com" class="social-link"><i class="fas fa-envelope"></i></a>
-                <a href="https://twitter.com/yukiny_sfc" class="social-link"><i class="fab fa-twitter"></i></a>
-            </div>
-        </div>
-    </footer>
+<section class="slide" data-lang="ja" style="--img-x:1124;--img-w:708;--text-w:956">
+  <div class="text">
+    <h2 class="title j">札幌国際芸術祭 2024</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Over Billions of Years</p>
+        <p class="body j">人間が10億年生きることができたら、<br>大地が流体のように振る舞う様子に立ち会えるのではないだろうか</p>
+        <p class="body j">大地はどのように生まれ、変化していくのか、高精細な映像表現と音像表現で可視聴化</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Scene4 Research &amp; Visual Software Development</p>
+        <p class="body">Scene5 Research &amp; Visual Software Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">8K Resolution, Particle Simulation, Fluid Simulation</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body j">札幌国際芸術祭, モエレ沼公園, 2024</p>
+        <p class="body"><a href="https://2024.siaf.jp/guidekit/moere-en.pdf" target="_blank" rel="noopener">https://2024.siaf.jp/guidekit/moere-en.pdf</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s06.jpg" alt="札幌国際芸術祭 2024" loading="lazy"></div>
+  <p class="caption">2024 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:859;--img-w:973;--text-w:691">
+  <div class="text">
+    <h2 class="title">Depse</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iOS App “Depse”</p>
+        <p class="body">Bring beauty to your lock screen, and a little happiness to every day.</p>
+        <p class="body">Create images perfectly suited for the iOS 16 Lock Screen.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Image Processing Engine Development</p>
+        <p class="body">3D Graphics Engine Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://depse.net/" target="_blank" rel="noopener">https://depse.net/</a></p>
+        <p class="body"><a href="https://apps.apple.com/jp/iphone/story/id1681707216" target="_blank" rel="noopener">https://apps.apple.com/jp/iphone/story/id1681707216</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s07.jpg" alt="Depse" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:785;--img-w:1047;--text-w:617">
+  <div class="text">
+    <h2 class="title">Depse</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iOS App “Depse”</p>
+        <p class="body j">美しいロック画面で幸せな毎日を。</p>
+        <p class="body j">iOS16のロック画面に最適な画像を作成しよう。</p>
+        <p class="body j">画像を背景と被写体に分離し、それぞれを調整できます</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">画像処理エンジンの実装</p>
+        <p class="body j">3Dグラフィックス周りの実装</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://depse.net/" target="_blank" rel="noopener">https://depse.net/</a></p>
+        <p class="body"><a href="https://apps.apple.com/jp/iphone/story/id1681707216" target="_blank" rel="noopener">https://apps.apple.com/jp/iphone/story/id1681707216</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s08.jpg" alt="Depse" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:846;--img-w:986;--text-w:678">
+  <div class="text">
+    <h2 class="title">FRRM</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iOS App “FRRM”</p>
+        <p class="body">&quot;Love the ones you love.&quot;</p>
+        <p class="body">Personal friendship management app designed to  nurture your most important bonds.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">iOS Application Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://shop.frrm.love/en" target="_blank" rel="noopener">https://shop.frrm.love/en</a></p>
+        <p class="body"><a href="https://apps.apple.com/jp/app/frrm/id6740982685" target="_blank" rel="noopener">https://apps.apple.com/jp/app/frrm/id6740982685</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s09.jpg" alt="FRRM" loading="lazy"></div>
+  <p class="caption">2026 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:846;--img-w:986;--text-w:678">
+  <div class="text">
+    <h2 class="title">FRRM</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iOS App “FRRM”</p>
+        <p class="body j">大切な人を、大切に。</p>
+        <p class="body j">友達、恋人、家族、同僚、仲間… 大切な人との思い出を 忘れないための機能をご用意</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">iOS Application Development</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://shop.frrm.love" target="_blank" rel="noopener">https://shop.frrm.love</a></p>
+        <p class="body"><a href="https://apps.apple.com/jp/app/frrm/id6740982685" target="_blank" rel="noopener">https://apps.apple.com/jp/app/frrm/id6740982685</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s10.jpg" alt="FRRM" loading="lazy"></div>
+  <p class="caption">2026 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">Club Ninja</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iPad Game “Club Ninja”</p>
+        <p class="body">Slash, dodge, and feel the beat! A bullet-hell rhythm game.</p>
+        <p class="body">Slash as many enemies as possible and survive until the music ends.</p>
+        <p class="body">A new genre blending bullet-hell and rhythm gameplay.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">LineYahoo OpenHackU 2024</p>
+        <p class="body">Happy Hacking Award</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Game Planning</p>
+        <p class="body">Game Software Full Implementation</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, MIDI Processing</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://hacku.yahoo.co.jp/hacku2024_tokyo/" target="_blank" rel="noopener">https://hacku.yahoo.co.jp/hacku2024_tokyo/</a></p>
+        <p class="body"><a href="https://www.youtube.com/watch?v=k2hDBNC-GJU" target="_blank" rel="noopener">https://www.youtube.com/watch?v=k2hDBNC-GJU</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s13.jpg" alt="Club Ninja" loading="lazy"></div>
+  <p class="caption">2025 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">Club Ninja</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iPad Game “Club Ninja”</p>
+        <p class="body j">斬って・避けて・音楽に乗れ！弾幕 x リズムゲーム</p>
+        <p class="body j">できるだけ多くの敵を斬りつつ、楽曲が終わるまで生き残ろう</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">LineYahoo OpenHackU 2024</p>
+        <p class="body">Happy Hacking Award</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">ゲームの企画</p>
+        <p class="body j">ゲームソフトウェアの実装</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, MIDI Processing</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://hacku.yahoo.co.jp/hacku2024_tokyo/" target="_blank" rel="noopener">https://hacku.yahoo.co.jp/hacku2024_tokyo/</a></p>
+        <p class="body"><a href="https://www.youtube.com/watch?v=k2hDBNC-GJU" target="_blank" rel="noopener">https://www.youtube.com/watch?v=k2hDBNC-GJU</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s13.jpg" alt="Club Ninja" loading="lazy"></div>
+  <p class="caption">2025 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:912;--img-w:920;--text-w:744">
+  <div class="text">
+    <h2 class="title">Particle Jellyfish</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">3D Fluid Simulation of Jellyfish</p>
+        <p class="body">A fluid simulation of 25 million particles.</p>
+        <p class="body">Visualizes the flow surrounding a jellyfish.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Full Creation</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, 3D Lattice Boltzmann Method, Particle Simulation</p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s15.jpg" alt="Particle Jellyfish" loading="lazy"></div>
+  <p class="caption">2024 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:912;--img-w:920;--text-w:744">
+  <div class="text">
+    <h2 class="title">Particle Jellyfish</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle j">くらげのシミュレーション</p>
+        <p class="body j">約2500万パーティクルを用いた流体シミュレーション</p>
+        <p class="body j">くらげ周りの流体流れを可視化</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">全ての製作</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, Particle Simulation</p>
+        <p class="body j">三次元格子ボルツマン法</p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s15.jpg" alt="Particle Jellyfish" loading="lazy"></div>
+  <p class="caption">2024 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:912;--img-w:920;--text-w:744">
+  <div class="text">
+    <h2 class="title">Light Renderer</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Visualizing the pathways of light</p>
+        <p class="body">Tracing light through wavelength-based color simulation.</p>
+        <p class="body">Rendering caustic patterns formed by the reflection and refraction of light.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Full Creation</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, 2D Path Tracing</p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s17.jpg" alt="Light Renderer" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:912;--img-w:920;--text-w:744">
+  <div class="text">
+    <h2 class="title">Light Renderer</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle j">光の道筋を可視化</p>
+        <p class="body j">波長ベースの光線シミュレーションによって光を追跡</p>
+        <p class="body j">光の反射と屈折によって生まれる集光模様を描き出す</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">全ての製作</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, 2D Path Tracing</p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s17.jpg" alt="Light Renderer" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">SwiftyCreatives</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Creative Coding Framework for Swift</p>
+        <p class="body">Using Metal directly for rendering. Inspired by Processing. Supports visionOS.</p>
+        <p class="body">Open Source Software.</p>
+        <p class="body">Bringing Processing-style creative coding syntax to Swift.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Full Creation</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, Font Rendering, 3D Graphics Programming, Image Processing</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://github.com/yukiny0811/swifty-creatives" target="_blank" rel="noopener">https://github.com/yukiny0811/swifty-creatives</a></p>
+        <p class="body"><a href="https://zenn.dev/yukiny/articles/e3178f83e44c35" target="_blank" rel="noopener">https://zenn.dev/yukiny/articles/e3178f83e44c35</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s19.jpg" alt="SwiftyCreatives" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">SwiftyCreatives</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle j">メディアアートをSwiftで！</p>
+        <p class="body j">クリエイティブコーディングフレームワーク</p>
+        <p class="body j">オープンソースソフトウェアとして公開</p>
+        <p class="body j">レンダリングパイプライン含め全てを実装</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">全ての実装</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, Font Rendering, 3D Graphics Programming, Image Processing</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://github.com/yukiny0811/swifty-creatives" target="_blank" rel="noopener">https://github.com/yukiny0811/swifty-creatives</a></p>
+        <p class="body"><a href="https://zenn.dev/yukiny/articles/e3178f83e44c35" target="_blank" rel="noopener">https://zenn.dev/yukiny/articles/e3178f83e44c35</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s19.jpg" alt="SwiftyCreatives" loading="lazy"></div>
+  <p class="caption">2023 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">Minecraft Renderer</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">Realtime Path Tracer for Minecraft World</p>
+        <p class="body">Rendering a Minecraft world in Swift and Metal.</p>
+        <p class="body">Path tracers for both real-time rendering and cinematic production.</p>
+        <p class="body">Fine path tracing with NEE-based emission sampling and Intel OIDN denoising.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Full Creation</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, 3D Graphics Programming, Physically Based Rendering</p>
+        <p class="body">Next Event Estimation, Intel Open Image Denoise</p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s21.jpg" alt="Minecraft Renderer" loading="lazy"></div>
+  <p class="caption">2025 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">Minecraft Renderer</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle j">リアルタイムパストレーサー</p>
+        <p class="body j">Minecraftのワールドから抽出したブロックデータを元にSwift+Metalでレンダリング</p>
+        <p class="body j">リアルタイム用・映像制作用の2種類のパストレーサーを制作</p>
+        <p class="body j">高速化と高品質化のためにNext Event Estimation, Intel OIDNを実装</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">全ての製作</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, 3D Graphics Programming, Physically Based Rendering</p>
+        <p class="body">Next Event Estimation, Intel Open Image Denoise</p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s21.jpg" alt="Minecraft Renderer" loading="lazy"></div>
+  <p class="caption">2025 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="en" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">iLMiNA</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iOS App “iLMiNA”</p>
+        <p class="body">Bringing professional digital illustration tools to mobile.</p>
+        <p class="body">Live streaming with seamless YouTube integration.</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body">Youtube Streaming Implementation</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, RTMP Streaming</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://ilmina.net/ja/" target="_blank" rel="noopener">https://ilmina.net/ja/</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s23.jpg" alt="iLMiNA" loading="lazy"></div>
+  <p class="caption">2026 Yuki Kuwashima</p>
+</section>
+
+<section class="slide" data-lang="ja" style="--img-x:1102;--img-w:730;--text-w:934">
+  <div class="text">
+    <h2 class="title">iLMiNA</h2>
+    <div class="contents">
+      <div class="section">
+        <p class="subtitle">iOS App “iLMiNA”</p>
+        <p class="body j">本格的なデジタルイラスト制作をモバイル環境で実現</p>
+        <p class="body j">YouTubeと連携したライブ配信機能を搭載</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Role</p>
+        <p class="body j">配信機能の実装</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">Technology</p>
+        <p class="body">Swift, Metal, RTMP Streaming</p>
+      </div>
+      <div class="section">
+        <p class="subtitle">References</p>
+        <p class="body"><a href="https://ilmina.net/ja/" target="_blank" rel="noopener">https://ilmina.net/ja/</a></p>
+      </div>
+    </div>
+  </div>
+  <div class="media"><img src="assets/s23.jpg" alt="iLMiNA" loading="lazy"></div>
+  <p class="caption">2026 Yuki Kuwashima</p>
+</section>
+</main>
 </body>
 </html>

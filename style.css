@@ -1,0 +1,268 @@
+/* Recreates the Figma "Portfolio" slides (1920x1080 design units). */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+}
+
+body {
+  color: #1f1f1f;
+  font-family: "Zen Kaku Gothic New", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Noto Sans JP", sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -webkit-text-size-adjust: 100%;
+}
+
+p,
+h1,
+h2 {
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Language: Latin text -2%, Japanese text +2% (as in the slides) */
+.title,
+.subtitle,
+.body,
+.caption,
+.lang-switch {
+  letter-spacing: -0.02em;
+}
+
+.j {
+  letter-spacing: 0.02em;
+}
+
+.slide {
+  display: none;
+}
+
+html[lang="en"] .slide[data-lang="en"],
+html[lang="ja"] .slide[data-lang="ja"] {
+  display: block;
+}
+
+.title {
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.subtitle {
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.body {
+  font-weight: 400;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.caption {
+  color: #343434;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.media img {
+  display: block;
+  width: 100%;
+}
+
+.lang-switch {
+  position: absolute;
+  color: #343434;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.lang-switch button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+  opacity: 0.35;
+}
+
+html[lang="en"] .lang-switch [data-set-lang="en"],
+html[lang="ja"] .lang-switch [data-set-lang="ja"] {
+  opacity: 1;
+}
+
+/* Desktop: each section is a 16:9 slide scaled to the viewport width */
+@media (min-width: 900px) {
+  main {
+    container-type: inline-size;
+  }
+
+  .slide {
+    --u: calc(100cqw / 1920);
+    position: relative;
+    height: calc(1080 * var(--u));
+  }
+
+  .text {
+    position: absolute;
+    top: calc(80 * var(--u));
+    left: calc(88 * var(--u));
+    max-width: calc((var(--img-x) - 88 - 24) * var(--u));
+    display: flex;
+    flex-direction: column;
+    gap: calc(40 * var(--u));
+  }
+
+  .contents {
+    display: flex;
+    flex-direction: column;
+    gap: calc(32 * var(--u));
+  }
+
+  .section {
+    display: flex;
+    flex-direction: column;
+    gap: calc(10 * var(--u));
+  }
+
+  .title {
+    padding: 0 calc(3 * var(--u));
+    font-size: calc(40 * var(--u));
+  }
+
+  .subtitle {
+    padding: 0 calc(5 * var(--u));
+    font-size: calc(28 * var(--u));
+  }
+
+  .body {
+    padding: 0 calc(5 * var(--u));
+    font-size: calc(24 * var(--u));
+  }
+
+  .caption {
+    position: absolute;
+    top: calc(982 * var(--u));
+    left: calc(88 * var(--u));
+    padding: 0 calc(6 * var(--u));
+    font-size: calc(12 * var(--u));
+  }
+
+  .media {
+    position: absolute;
+    top: calc(80 * var(--u));
+    left: calc(var(--img-x) * var(--u));
+    width: calc(var(--img-w) * var(--u));
+    height: calc(920 * var(--u));
+  }
+
+  .media img {
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .lang-switch {
+    top: calc(31 * var(--u));
+    right: calc(88 * var(--u));
+    padding: 0 calc(6 * var(--u));
+    font-size: calc(12 * var(--u));
+  }
+}
+
+/* Mobile: text, image and caption stacked */
+@media (max-width: 899px) {
+  .slide {
+    position: relative;
+    padding: 56px 24px 48px;
+  }
+
+  html[lang="en"] .slide[data-lang="en"],
+  html[lang="ja"] .slide[data-lang="ja"] {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .contents {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .section {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+  }
+
+  .title {
+    font-size: 26px;
+  }
+
+  .subtitle {
+    font-size: 18px;
+  }
+
+  .body {
+    font-size: 15px;
+  }
+
+  .caption {
+    font-size: 10px;
+  }
+
+  .media img {
+    height: auto;
+  }
+
+  .lang-switch {
+    top: 20px;
+    right: 24px;
+    font-size: 11px;
+  }
+}
+
+/* GitHub link under the career section */
+.github {
+  display: inline-flex;
+  align-self: flex-start;
+  align-items: center;
+  gap: 0.4em;
+}
+
+.github svg {
+  display: block;
+  flex-shrink: 0;
+  width: 1.17em;
+  height: 1.17em;
+  fill: currentColor;
+}
+
+.github span {
+  display: block;
+  position: relative;
+  top: -0.11em; /* optical centering against the icon */
+  line-height: 1;
+  font-size: 0.8em;
+  font-weight: 700;
+}
